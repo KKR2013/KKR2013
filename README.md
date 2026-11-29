@@ -1,6 +1,6 @@
 ### Welcome to my profile
 
-I'm Qibli(a character from Wings Of Fire), a 8th grader living in India.
+I'm kachint, a 8th grader living in India.
 I love Computer Science and other related topics including the creation of apps, websites, games and etc.
 I normally code in Python, but am currently learning C
 

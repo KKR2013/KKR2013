@@ -2,7 +2,7 @@
 
 I'm kachint, a 8th grader living in India.
 I love Computer Science and other related topics including the creation of apps, websites, games and etc.
-I normally code in Python, but am currently learning C
+I normally code in Python, but am currently learning C and Web Dev(HTML, CSS, JS).
 
 Fun Facts:
  - I love to crochet
